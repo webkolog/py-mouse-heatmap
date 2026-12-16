@@ -4,7 +4,8 @@
 [![Python Version](https://img.shields.io/badge/python-3.8%2B-blue.svg)](https://www.python.org/)
 [![Python Tests](https://github.com/webkolog/py-mouse-heatmap/actions/workflows/python-tests.yml/badge.svg)](https://github.com/webkolog/py-mouse-heatmap/actions/workflows/python-tests.yml)
 [![GitHub Release](https://img.shields.io/github/v/release/webkolog/py-mouse-heatmap?color=blue)](https://github.com/webkolog/py-mouse-heatmap/releases)
-[![GitHub Downloads](https://img.shields.io/github/downloads/webkolog/py-mouse-heatmap/total.svg)](https://github.com/webkolog/py-mouse-heatmap/releases)
+[![GitHub Downloads](https://img.shields.io/github/downloads/webkolog/py-mouse-heatmap/total.svg?cacheSeconds=300)](https://github.com/webkolog/py-mouse-heatmap/releases)
+![GitHub Downloads](https://img.shields.io/github/downloads/webkolog/py-mouse-heatmap/total.svg)
 
 
 **Version:** 1.0
